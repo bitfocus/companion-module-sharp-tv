@@ -1,18 +1,16 @@
 # companion-module-sharp-tv
-See HELP.md and LICENSE
 
-**V0.0.1** 
-* Initial module
-* Includes most commands available, and rough presets for them
+Bitfocus Companion module. Controls Sharp TVs and professional displays.
 
-**V0.0.2**
-* Added channel select, both analog and digital
-* Semi Fixed the preset button text
+See [HELP.md](./companion/HELP.md), [CHANGELOG.md](./companion/CHANGELOG.md) and [LICENSE](./LICENSE).
 
-**V1.0.0**
-* Swaped "Power ON/OFF" Actions to work as expected
-* Renamed "Quick Power ON/OFF" to "Network Card ON/OFF"
-* Confirmed working on some models
+## Development
 
-**To Do**
-* Fix some preset button text's / size's
+Requires Node.js 26 and Yarn 4 (via corepack).
+
+```sh
+yarn install
+yarn format    # prettier
+yarn test
+yarn package   # build the module package
+```
